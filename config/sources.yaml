@@ -1,0 +1,52 @@
+- id: wayne-resa
+  name: Wayne RESA
+  site: https://www.resa.net/
+  news_pages:
+    - https://www.resa.net/about/news
+  rfp_pages:
+    - https://www.resa.net/about/purchasing
+- id: oakland-schools
+  name: Oakland Schools
+  site: https://www.oakland.k12.mi.us/
+  news_pages:
+    - https://www.oakland.k12.mi.us/departments/communications/newsroom
+- id: macomb-isd
+  name: Macomb ISD
+  site: https://www.misd.net/
+  news_pages:
+    - https://www.misd.net/news.html
+- id: kent-isd
+  name: Kent ISD
+  site: https://www.kentisd.org/
+  news_pages:
+    - https://www.kentisd.org/about-us/news/
+- id: genesee-isd
+  name: Genesee ISD
+  site: https://www.geneseeisd.org/
+  news_pages:
+    - https://www.geneseeisd.org/about-us/news
+- id: washtenaw-isd
+  name: Washtenaw ISD
+  site: https://www.washtenawisd.org/
+  news_pages:
+    - https://www.washtenawisd.org/about/news
+- id: ingham-isd
+  name: Ingham ISD
+  site: https://www.inghamisd.org/
+  news_pages:
+    - https://www.inghamisd.org/about/newsroom/
+- id: saginaw-isd
+  name: Saginaw ISD
+  site: https://www.sisd.cc/
+  news_pages:
+    - https://www.sisd.cc/about/newsroom
+- id: kalamazoo-resa
+  name: Kalamazoo RESA
+  site: https://www.kresa.org/
+  news_pages:
+    - https://www.kresa.org/site/default.aspx?PageType=14&DomainID=4&PageID=1&ModuleInstanceID=43&ViewID=c83d46ac-74fe-4857-8c9a-5922a80225e2&IsMoreExpandedView=True
+- id: st-clair-resa
+  name: St. Clair County RESA
+  site: https://sccresa.org/
+  news_pages:
+    - https://sccresa.org/communications/newsroom/
